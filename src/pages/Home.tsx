@@ -1,8 +1,81 @@
 import { Link } from 'react-router-dom'
 
+function PhoneWorldFeed() {
+  return (
+    <div className="phone-screen">
+      <div className="mock-feed">
+        <div className="mock-feed-header">
+          <div className="mock-feed-header-dot" />
+          <div className="mock-feed-header-bar" />
+        </div>
+        <div className="mock-post">
+          <div className="mock-line" style={{ width: '88%' }} />
+          <div className="mock-line" style={{ width: '72%' }} />
+          <div className="mock-line mock-line--accent" style={{ width: '38%' }} />
+        </div>
+        <div className="mock-post">
+          <div className="mock-line" style={{ width: '95%' }} />
+          <div className="mock-line" style={{ width: '60%' }} />
+        </div>
+        <div className="mock-post">
+          <div className="mock-line" style={{ width: '80%' }} />
+          <div className="mock-line" style={{ width: '90%' }} />
+          <div className="mock-line" style={{ width: '45%' }} />
+          <div className="mock-line mock-line--accent" style={{ width: '32%' }} />
+        </div>
+        <div className="mock-post mock-post--faded">
+          <div className="mock-line" style={{ width: '70%' }} />
+          <div className="mock-line" style={{ width: '50%' }} />
+        </div>
+      </div>
+    </div>
+  )
+}
+
+function PhoneNearMe() {
+  return (
+    <div className="phone-screen">
+      <div className="mock-map">
+        <div className="mock-ring" style={{ width: '220px', height: '220px', opacity: 0.06 }} />
+        <div className="mock-ring" style={{ width: '150px', height: '150px', opacity: 0.1 }} />
+        <div className="mock-ring" style={{ width: '80px', height: '80px', opacity: 0.18 }} />
+        <div className="mock-center-dot" />
+        <div className="mock-pin" style={{ top: '28%', left: '62%' }} />
+        <div className="mock-pin mock-pin--dim" style={{ top: '55%', left: '30%' }} />
+        <div className="mock-pin mock-pin--dim" style={{ top: '68%', left: '65%' }} />
+        <div className="mock-map-label">3 near you</div>
+      </div>
+    </div>
+  )
+}
+
+function PhoneWrite() {
+  return (
+    <div className="phone-screen">
+      <div className="mock-write">
+        <div className="mock-write-header">
+          <div className="mock-line mock-line--prompt" style={{ width: '65%' }} />
+          <div className="mock-line" style={{ width: '90%', marginTop: '6px' }} />
+          <div className="mock-line" style={{ width: '75%' }} />
+          <div className="mock-line" style={{ width: '50%' }} />
+        </div>
+        <div className="mock-textarea" />
+        <div className="mock-write-footer">
+          <div className="mock-location-tag">
+            <div className="mock-location-dot" />
+            <div className="mock-line" style={{ width: '60px', height: '5px' }} />
+          </div>
+          <div className="mock-submit-btn" />
+        </div>
+      </div>
+    </div>
+  )
+}
+
 export default function Home() {
   return (
     <div className="page">
+
       {/* Hero */}
       <section className="hero">
         <h1 className="hero-title">Lethe</h1>
@@ -32,7 +105,16 @@ export default function Home() {
             </span>
           </a>
         </div>
-        <p className="hero-coming-soon">Coming soon.</p>
+        <p className="hero-coming-soon">Coming soon to iPhone and Android.</p>
+
+        {/* Trust strip */}
+        <div className="trust-strip">
+          <span className="trust-item">No profiles</span>
+          <span className="trust-sep" aria-hidden="true">·</span>
+          <span className="trust-item">No public identity</span>
+          <span className="trust-sep" aria-hidden="true">·</span>
+          <span className="trust-item">Disappears after 24 hours</span>
+        </div>
       </section>
 
       <div className="divider" />
@@ -48,6 +130,40 @@ export default function Home() {
           No followers. No performance. Just the quiet truth of what you'd do or say
           if there were no consequences, no judgment, and no memory.
         </p>
+      </section>
+
+      <div className="divider" />
+
+      {/* See Lethe — screenshots */}
+      <section className="screenshots-section">
+        <h2 className="section-title">See Lethe</h2>
+        <p className="section-intro">A quiet look at the app experience.</p>
+        <div className="phone-scroll">
+          <div className="phone-cards">
+
+            <div className="phone-card">
+              <div className="phone-frame">
+                <PhoneWorldFeed />
+              </div>
+              <span className="phone-label">World feed</span>
+            </div>
+
+            <div className="phone-card">
+              <div className="phone-frame">
+                <PhoneNearMe />
+              </div>
+              <span className="phone-label">Near me</span>
+            </div>
+
+            <div className="phone-card">
+              <div className="phone-frame">
+                <PhoneWrite />
+              </div>
+              <span className="phone-label">Write</span>
+            </div>
+
+          </div>
+        </div>
       </section>
 
       <div className="divider" />
@@ -116,6 +232,7 @@ export default function Home() {
         </nav>
         <p className="footer-copy">© {new Date().getFullYear()} Lethe. All rights reserved.</p>
       </footer>
+
     </div>
   )
 }

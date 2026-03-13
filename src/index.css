@@ -397,11 +397,280 @@ body {
   border-color: var(--accent);
 }
 
+/* ─── Trust strip ───────────────────────────────────────────────────── */
+
+.trust-strip {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.trust-item {
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.trust-sep {
+  color: rgba(255, 255, 255, 0.1);
+  font-size: 0.8rem;
+  line-height: 1;
+}
+
+/* ─── Screenshots section ───────────────────────────────────────────── */
+
+.screenshots-section {
+  /* Intentionally un-constrained width so the scroll bleeds to edges on mobile */
+}
+
+.section-intro {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  margin-top: -0.75rem;
+  margin-bottom: 2.5rem;
+}
+
+.phone-scroll {
+  overflow-x: auto;
+  overflow-y: visible;
+  margin: 0 -1.5rem;
+  padding: 0.5rem 1.5rem 1.5rem;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.phone-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.phone-cards {
+  display: flex;
+  gap: 1.25rem;
+  width: max-content;
+}
+
+.phone-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.9rem;
+  scroll-snap-align: start;
+  flex-shrink: 0;
+}
+
+.phone-frame {
+  width: 186px;
+  height: 388px;
+  background: #0d0d15;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 30px;
+  padding: 14px 13px;
+  box-shadow:
+    0 2px 0 rgba(255, 255, 255, 0.04) inset,
+    0 24px 48px rgba(0, 0, 0, 0.5);
+}
+
+.phone-screen {
+  width: 100%;
+  height: 100%;
+  background: #08080e;
+  border-radius: 20px;
+  overflow: hidden;
+  position: relative;
+}
+
+.phone-label {
+  font-size: 0.7rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+/* ─── Mock UI — shared ──────────────────────────────────────────────── */
+
+.mock-line {
+  height: 6px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 3px;
+  margin-bottom: 5px;
+}
+
+.mock-line--accent {
+  background: rgba(168, 156, 247, 0.25);
+  height: 5px;
+}
+
+.mock-line--prompt {
+  background: rgba(168, 156, 247, 0.3);
+  margin-bottom: 8px;
+}
+
+/* ─── Mock UI — World feed ──────────────────────────────────────────── */
+
+.mock-feed {
+  padding: 16px 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.mock-feed-header {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 6px;
+}
+
+.mock-feed-header-dot {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: rgba(168, 156, 247, 0.18);
+  flex-shrink: 0;
+}
+
+.mock-feed-header-bar {
+  height: 6px;
+  flex: 1;
+  background: rgba(255, 255, 255, 0.07);
+  border-radius: 3px;
+}
+
+.mock-post {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 9px;
+  padding: 11px 11px 10px;
+}
+
+.mock-post--faded {
+  opacity: 0.4;
+}
+
+/* ─── Mock UI — Near me ─────────────────────────────────────────────── */
+
+.mock-map {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background: #07070d;
+}
+
+.mock-ring {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid var(--accent);
+}
+
+.mock-center-dot {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+  opacity: 0.9;
+  box-shadow: 0 0 10px var(--accent);
+}
+
+.mock-pin {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+  opacity: 0.55;
+}
+
+.mock-pin--dim {
+  opacity: 0.25;
+  width: 5px;
+  height: 5px;
+}
+
+.mock-map-label {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 0.6rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  white-space: nowrap;
+  background: rgba(8, 8, 14, 0.85);
+  padding: 5px 10px;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+/* ─── Mock UI — Write ───────────────────────────────────────────────── */
+
+.mock-write {
+  padding: 18px 13px 16px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.mock-write-header {
+  margin-bottom: 4px;
+}
+
+.mock-textarea {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 9px;
+  min-height: 120px;
+}
+
+.mock-write-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.mock-location-tag {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 8px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 20px;
+}
+
+.mock-location-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: rgba(168, 156, 247, 0.5);
+  flex-shrink: 0;
+}
+
+.mock-submit-btn {
+  height: 26px;
+  width: 64px;
+  background: rgba(168, 156, 247, 0.2);
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
 /* ─── Responsive ────────────────────────────────────────────────────── */
 
 @media (max-width: 600px) {
   .hero {
-    padding: 5rem 0 3rem;
+    padding: 5.5rem 0 3.5rem;
   }
 
   .hero-buttons {
@@ -412,6 +681,16 @@ body {
   .btn-store {
     width: 100%;
     max-width: 260px;
+  }
+
+  .trust-strip {
+    flex-direction: column;
+    gap: 0.45rem;
+    margin-top: 1.75rem;
+  }
+
+  .trust-sep {
+    display: none;
   }
 
   .pillars {
