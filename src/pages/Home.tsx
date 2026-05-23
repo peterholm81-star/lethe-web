@@ -120,7 +120,7 @@ export default function Home() {
       <div className="divider" />
 
       {/* What Lethe is */}
-      <section className="content-section">
+      <section className="content-section content-section--centered">
         <h2 className="section-title">What is Lethe?</h2>
         <div className="prompt-block">
           <p className="prompt-text">"If no one ever knew, I would..."</p>
@@ -169,7 +169,7 @@ export default function Home() {
       <div className="divider" />
 
       {/* How it works */}
-      <section className="content-section">
+      <section className="content-section content-section--centered">
         <h2 className="section-title">How it works</h2>
         <div className="pillars">
           <div className="pillar">
